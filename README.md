@@ -1,6 +1,6 @@
 # SURVIVAL
 
-**Oleadas de zombis en una ciudad abandonada, solo o con hasta tres amigos.** Para Android, iPhone y PC.
+**Oleadas de zombis en una ciudad abandonada y en un circo que nadie apagó, solo o con hasta tres amigos.** Para Android, iPhone y PC.
 
 ![Menú principal de Survival](imagenes/portada.jpg)
 
@@ -12,7 +12,7 @@
 | **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 335 MB | iOS 15 o superior y una app para firmarla |
 | **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 330 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 185 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
+**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 215 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
 
 ### Cómo se instala
 
@@ -43,7 +43,7 @@ La IPA **no está firmada**, así que no se instala con solo tocarla. Necesitas 
 
 ## De qué va
 
-La ciudad cayó y solo quedas tú, con una pistola y lo que encuentres. Cada oleada trae más zombis, más rápidos y más resistentes. Entre una y otra, registra los edificios, compra lo que puedas y prepárate: **cada cinco oleadas llega un jefe.**
+El mundo cayó y solo quedas tú, con una pistola y lo que encuentres. Cada oleada trae más zombis, más rápidos y más resistentes. Entre una y otra, registra los edificios, compra lo que puedas y prepárate: **cada cinco oleadas llega un jefe.**
 
 ![Una horda bajo la tormenta](imagenes/horda.jpg)
 
@@ -54,6 +54,18 @@ Hospital, centro comercial, comisaría, gasolinera y decenas de casas y locales 
 |---|---|
 | ![Calle al atardecer con un carro en llamas](imagenes/ciudad-atardecer.jpg) | ![El hospital durante una tormenta](imagenes/ciudad-tormenta.jpg) |
 | ![El retén entre la neblina](imagenes/ciudad-neblina.jpg) | ![Estacionamiento del centro comercial](imagenes/ciudad-centro-comercial.jpg) |
+
+### El Circo de la Risa
+Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de la gran carpa, súbete al carrusel, que sigue girando, busca botín en los puestos y los remolques, o entra a la **Casa de la Risa**: pasillos torcidos, una sala de espejos y un teatro de títeres. Hay luna llena, neblina o lluvia, y la barda se rompe por sitios distintos en cada partida. Aquí el primer jefe siempre es el Payaso.
+
+![La entrada del circo](imagenes/circo-entrada.jpg)
+
+| | |
+|---|---|
+| ![La gran carpa](imagenes/circo-carpa.jpg) | ![La Casa de la Risa](imagenes/circo-casa-risa.jpg) |
+| ![El carrusel y la rueda de la fortuna](imagenes/circo-carrusel.jpg) | ![La sala de los espejos](imagenes/circo-espejos.jpg) |
+
+![La avenida de la feria](imagenes/circo-avenida.jpg)
 
 ### Jefes con sus propias mañas
 Cinco jefes: el **Líder Infectado** llama a la horda, el **Bruto** embiste y arranca el asfalto para lanzártelo, el **Payaso Psicológico** provoca pánico, el **Soldado Fantasma** se vuelve casi invisible y la **Enfermera Corrupta** infecta y levanta a los caídos.
@@ -76,8 +88,8 @@ Cinco jefes: el **Líder Infectado** llama a la horda, el **Bruto** embiste y ar
 Cooperativo de hasta **4 jugadores**, por internet con un código de sala o en la misma red WiFi. Hay lista de amigos con invitaciones, chat de texto, y puedes levantar a un compañero caído.
 
 ### Modos
-- **Supervivencia:** oleadas cada vez más duras, con un respiro entre cada una.
-- **Frenesí:** sin descanso, con más zombis y los rápidos desde el principio.
+- **Supervivencia** (en el circo, **Última función**)**:** oleadas cada vez más duras, con un respiro entre cada una.
+- **Frenesí:** en los dos mapas; sin descanso, con más zombis y los rápidos desde el principio.
 - **Entrenamiento:** una plaza pequeña para aprender a moverte y apuntar.
 
 ## Controles
