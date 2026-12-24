@@ -12,7 +12,7 @@
 | **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 335 MB | iOS 15 o superior y una app para firmarla |
 | **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 330 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 215 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
+**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 270 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
 
 ### Cómo se instala
 
@@ -46,6 +46,12 @@ La IPA **no está firmada**, así que no se instala con solo tocarla. Necesitas 
 El mundo cayó y solo quedas tú, con una pistola y lo que encuentres. Cada oleada trae más zombis, más rápidos y más resistentes. Entre una y otra, registra los edificios, compra lo que puedas y prepárate: **cada cinco oleadas llega un jefe.**
 
 ![Una horda bajo la tormenta](imagenes/horda.jpg)
+
+| | |
+|---|---|
+| ![Zombis de cerca, de noche y con lluvia](imagenes/zombi-noche.jpg) | ![Zombis de cerca en un día nublado](imagenes/zombi-dia.jpg) |
+
+En calidad Media o Alta, los zombis que tienes más cerca se ven con todo su detalle.
 
 ### Una ciudad que cambia en cada partida
 Hospital, centro comercial, comisaría, gasolinera y decenas de casas y locales en los que se puede entrar. El clima, los carros, los árboles y los objetos se reparten de forma distinta cada vez.
