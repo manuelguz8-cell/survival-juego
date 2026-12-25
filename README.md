@@ -12,7 +12,7 @@
 | **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 335 MB | iOS 15 o superior y una app para firmarla |
 | **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 330 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 270 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
+**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 575 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
 
 ### Cómo se instala
 
@@ -62,7 +62,7 @@ Hospital, centro comercial, comisaría, gasolinera y decenas de casas y locales 
 | ![El retén entre la neblina](imagenes/ciudad-neblina.jpg) | ![Estacionamiento del centro comercial](imagenes/ciudad-centro-comercial.jpg) |
 
 ### El Circo de la Risa
-Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de la gran carpa, súbete al carrusel, que sigue girando, busca botín en los puestos y los remolques, o entra a la **Casa de la Risa**: pasillos torcidos, una sala de espejos y un teatro de títeres. Hay luna llena, neblina o lluvia, y la barda se rompe por sitios distintos en cada partida. Aquí el primer jefe siempre es el Payaso.
+Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de la gran carpa, súbete al carrusel, que sigue girando, busca botín en los puestos y los remolques, o entra a la **Casa de la Risa**: pasillos torcidos, una sala de espejos y un teatro de títeres. Hay luna llena, neblina o lluvia, y la barda se rompe por sitios distintos en cada partida. La horda también es del circo: payasos de pista, mozos y acróbatas. Aquí el primer jefe siempre es el Payaso.
 
 ![La entrada del circo](imagenes/circo-entrada.jpg)
 
@@ -73,13 +73,32 @@ Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de 
 
 ![La avenida de la feria](imagenes/circo-avenida.jpg)
 
+![La horda del circo](imagenes/circo-horda.jpg)
+
 ### Jefes con sus propias mañas
-Cinco jefes: el **Líder Infectado** llama a la horda, el **Bruto** embiste y arranca el asfalto para lanzártelo, el **Payaso Psicológico** provoca pánico, el **Soldado Fantasma** se vuelve casi invisible y la **Enfermera Corrupta** infecta y levanta a los caídos.
+Cada cinco oleadas llega un jefe, y cada mapa tiene los suyos.
+
+**En la ciudad:** el **Líder Infectado** llama a la horda, el **Bruto** embiste y arranca el asfalto para lanzártelo, el **Soldado Fantasma** se vuelve casi invisible y la **Enfermera Corrupta** infecta y levanta a los caídos.
 
 | | |
 |---|---|
 | ![El Líder Infectado](imagenes/jefe-lider.jpg) | ![El Bruto](imagenes/jefe-bruto.jpg) |
-| ![El Payaso Psicológico](imagenes/jefe-payaso.jpg) | ![El Soldado Fantasma](imagenes/jefe-soldado.jpg) |
+
+![El Soldado Fantasma](imagenes/jefe-soldado.jpg)
+
+**En el circo:** el **Payaso Psicológico** provoca pánico. El **Maestro de ceremonias** hace entrar a la horda y te encierra en un aro de fuego. **Boca en el pecho** abre las fauces, te aspira y muerde a quien no se alejó. Y el **Payaso de dos cabezas** avanza con los cuatro brazos hechos un molino y hace malabares con pelotas que revientan.
+
+| | |
+|---|---|
+| ![El Maestro de ceremonias](imagenes/jefe-maestro.jpg) | ![Boca en el pecho](imagenes/jefe-boca.jpg) |
+| ![El Payaso de dos cabezas](imagenes/jefe-doscabezas.jpg) | ![El Payaso Psicológico](imagenes/jefe-payaso.jpg) |
+
+### Minijefes que vuelven con refuerzos
+También en el circo, entre un jefe y otro. El **Lanzacuchillos** se arranca los cuchillos que lleva clavados y te los lanza en abanico: agáchate o cúbrete. El **Domador** te jala con su cadena y azuza a los zombis cercanos para que corran más. Cada vez que regresan son más.
+
+| | |
+|---|---|
+| ![El Lanzacuchillos](imagenes/circo-lanzacuchillos.jpg) | ![El Domador](imagenes/circo-domador.jpg) |
 
 ### Un arsenal para armar a tu gusto
 - **18 armas** en seis clases: pistolas, subfusiles, escopetas, fusiles, precisión y ametralladoras.
@@ -100,7 +119,7 @@ Cooperativo de hasta **4 jugadores**, por internet con un código de sala o en l
 
 ## Controles
 
-**En el celular** todo está en pantalla: arrastra la palanca hacia arriba para correr. En **Ajustes → Personalizar controles** puedes mover, agrandar o aclarar cada botón. También se puede apuntar con el giroscopio.
+**En el celular** todo está en pantalla: para correr, usa el botón o arrastra la palanca hacia arriba. En **Ajustes → Personalizar controles** puedes mover, agrandar o aclarar cada botón, y ocultar los que no uses. También se puede apuntar con el giroscopio.
 
 **En PC:**
 
