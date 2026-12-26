@@ -8,11 +8,13 @@
 
 | | Archivo | Tamaño | Necesitas |
 |---|---|---|---|
-| **Android** | [Survival-Android.apk](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk) | 441 MB | Android 7 o superior, de 64 bits |
-| **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 335 MB | iOS 15 o superior y una app para firmarla |
-| **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 330 MB | Windows de 64 bits y tarjeta de video con Vulkan |
+| **Android** | [Survival-Android.apk](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk) | 923 MB | Android 7 o superior, de 64 bits |
+| **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 686 MB | iOS 15 o superior y una app para firmarla |
+| **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 673 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**La primera vez que lo abras te pedirá actualizar.** Toca **ACTUALIZAR** (unos 575 MB, mejor con WiFi), cierra el juego y vuelve a abrirlo. Así entras en la versión más nueva, y las siguientes llegan igual, sin volver a esta página. Para jugar en línea, todos deben tener la misma versión.
+**Traen la versión 0.10.0 completa: se instala y se juega, sin descargar nada más.** Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión.
+
+**¿Ya lo tienes instalado?** Al abrirlo te ofrece cada versión nueva; no hace falta volver a descargarlo. Pero si lo instalaste antes de la 0.10.0, poner este archivo encima, **sin desinstalar**, hace que las siguientes actualizaciones pesen mucho menos.
 
 ### Cómo se instala
 
