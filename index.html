@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survival — Descargas</title>
+<meta name="description" content="Survival: oleadas de zombis en una ciudad abandonada y en un circo, solo o con hasta tres amigos. Descargas para Android, iPhone y PC.">
+<style>
+  :root{
+    --fondo:#0b0d10; --panel:#14181d; --linea:#262c33;
+    --hueso:#e9e4d8; --tenue:#9aa3ad; --ambar:#f2a33c; --rojo:#d84a3a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fondo);color:var(--hueso);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+  a{color:var(--ambar)}
+  .envoltura{max-width:960px;margin:0 auto;padding:24px 18px 64px}
+  header{text-align:center;padding:16px 0 8px}
+  h1{font-size:2.4rem;letter-spacing:.06em;margin:.2em 0}
+  .lema{color:var(--tenue);max-width:640px;margin:0 auto 20px}
+  h2{border-bottom:1px solid var(--linea);padding-bottom:6px;margin:40px 0 18px}
+  video,.portada{width:100%;border-radius:12px;border:1px solid var(--linea);display:block}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tarjeta{background:var(--panel);border:1px solid var(--linea);border-radius:12px;padding:18px}
+  .tarjeta h3{margin:.1em 0 .1em;font-size:1.2rem}
+  .tarjeta .nota{color:var(--tenue);font-size:.9rem;min-height:2.6em}
+  .boton{display:block;text-align:center;text-decoration:none;font-weight:700;
+    background:var(--ambar);color:#15110a;padding:13px 16px;border-radius:10px;margin-top:10px}
+  .boton:hover{filter:brightness(1.08)}
+  .boton.linea{background:transparent;color:var(--hueso);border:1px solid var(--linea)}
+  .aviso{background:var(--panel);border:1px solid var(--linea);border-left:3px solid var(--ambar);
+    border-radius:8px;padding:12px 14px;color:var(--tenue);font-size:.92rem;margin-top:14px}
+  footer{margin-top:48px;color:var(--tenue);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="envoltura">
+
+  <header>
+    <h1>SURVIVAL</h1>
+    <p class="lema">Oleadas de zombis en una ciudad abandonada y en un circo que nadie apagó, solo o con hasta tres amigos. Para Android, iPhone y PC.</p>
+  </header>
+
+  <video controls muted playsinline poster="imagenes/horda.jpg" preload="none">
+    <source src="videos/survival-trailer.mp4" type="video/mp4">
+    Tu navegador no puede reproducir el video. <a href="videos/survival-trailer.mp4">Descárgalo aquí.</a>
+  </video>
+  <p style="text-align:center;color:var(--tenue);margin-top:8px">
+    ▶ Tráiler · <a href="https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-trailer-1080p.mp4">descargar en HD 1080p</a>
+  </p>
+
+  <h2>Descargar el juego</h2>
+  <div class="rejilla">
+    <div class="tarjeta">
+      <h3>Android</h3>
+      <p class="nota">Android 7 o superior, de 64 bits. Pesa 923 MB.</p>
+      <a class="boton" href="https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk">Descargar APK</a>
+    </div>
+    <div class="tarjeta">
+      <h3>iPhone</h3>
+      <p class="nota">iOS 15 o superior. La IPA no está firmada: necesitas ESign (abajo). Pesa 686 MB.</p>
+      <a class="boton" href="https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa">Descargar IPA</a>
+    </div>
+    <div class="tarjeta">
+      <h3>PC (Windows)</h3>
+      <p class="nota">Windows de 64 bits y tarjeta con Vulkan. Pesa 673 MB.</p>
+      <a class="boton" href="https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip">Descargar ZIP</a>
+    </div>
+  </div>
+  <p class="aviso">Traen la versión 0.10.0 completa: se instala y se juega. Descárgalos con WiFi. Las versiones siguientes llegan dentro del juego. Para jugar en línea, todos con la misma versión.</p>
+
+  <h2>Instalar ESign (para el iPhone)</h2>
+  <p>ESign firma la IPA desde el propio iPhone. <strong>Abre esta página en Safari, en el iPhone</strong>, y toca:</p>
+  <div class="rejilla">
+    <div class="tarjeta">
+      <h3>ESign — instalar</h3>
+      <p class="nota">Se instala al tocarlo (solo funciona en Safari, en el iPhone).</p>
+      <a class="boton" href="itms-services://?action=download-manifest&amp;url=https://raw.githubusercontent.com/davidum19/Delt4-OTA/refs/heads/main/hanko/manifest.plist">Instalar ESign</a>
+    </div>
+    <div class="tarjeta">
+      <h3>ESign — IPA</h3>
+      <p class="nota">Por si prefieres firmarlo con otra herramienta.</p>
+      <a class="boton linea" href="https://github.com/davidum19/Delt4-OTA/releases/download/266/hanke.ipa">Descargar ESign (IPA)</a>
+    </div>
+  </div>
+  <p class="aviso">ESign, su certificado y esos enlaces son de terceros, no míos: revísalos antes de usarlos. El <strong>paso a paso completo</strong> (confiar en ESign, el certificado, firmar el juego) y el <strong>DNS anti-revoke</strong> están en el <a href="https://github.com/manuelguz8-cell/survival-juego#iphone">README</a>.</p>
+
+  <footer>
+    Proyecto de un juego hecho por una persona. Código y detalles en
+    <a href="https://github.com/manuelguz8-cell/survival-juego">GitHub</a>.
+  </footer>
+
+</div>
+</body>
+</html>
