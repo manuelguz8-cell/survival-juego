@@ -42,11 +42,9 @@ La IPA **no está firmada**, así que no se instala con solo tocarla: hace falta
 
 **Paso a paso con ESign**
 
-1. **Instala ESign.** Abre en **Safari** (tiene que ser Safari) uno de estos enlaces:
-   - OTA, se instala al tocarlo: `itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/davidum19/Delt4-OTA/refs/heads/main/hanko/manifest.plist`
-   - IPA directa, por si la firmas con otra herramienta: `https://github.com/davidum19/Delt4-OTA/releases/download/266/hanke.ipa`
+1. **Instala ESign.** Lo más fácil: abre la **[página de descargas](https://manuelguz8-cell.github.io/survival-juego/)** en **Safari, en el iPhone**, y toca **«Instalar ESign»**. Ese botón sí se instala al tocarlo; aquí en GitHub ese enlace no se puede hacer tocable, por eso va en la página. Como alternativa, descarga la **[IPA de ESign](https://github.com/davidum19/Delt4-OTA/releases/download/266/hanke.ipa)** y fírmala con otra herramienta.
 
-   Con el OTA sale **«…intenta instalar ESign»** → **Instalar**. El icono aparece en la pantalla de inicio.
+   Al tocar «Instalar ESign» **no se descarga un archivo**: sale el aviso **«…intenta instalar ESign»** → **Instalar**, y el icono aparece en la pantalla de inicio. (Solo funciona en Safari, en el iPhone; en PC no hace nada.)
 2. **Confía en ESign.** La primera vez no abre. Ve a **Ajustes → General → VPN y gestión de dispositivos**, toca el certificado de ESign y dale **Confiar**. Ahora sí abre.
 3. **Mete un certificado en ESign.** Para firmar, ESign necesita un certificado (archivos `.p12` y `.mobileprovision`, a veces juntos en un `.zip`). Consíguelo de una fuente de confianza, ábrelo con ESign o impórtalo en **Ajustes de ESign → Certificado**; si el `.p12` tiene contraseña, te la pide.
 4. **Baja el juego.** Descarga `Survival-iPhone.ipa` de la tabla de arriba; queda en **Archivos**.
