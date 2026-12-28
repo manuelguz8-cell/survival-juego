@@ -4,6 +4,12 @@
 
 ![Menú principal de Survival](imagenes/portada.jpg)
 
+## Tráiler
+
+https://github.com/manuelguz8-cell/survival-juego/raw/main/videos/survival-trailer.mp4
+
+▶ [Ver el tráiler](https://github.com/manuelguz8-cell/survival-juego/raw/main/videos/survival-trailer.mp4) · [versión HD 1080p](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-trailer-1080p.mp4)
+
 ## Descargar
 
 | | Archivo | Tamaño | Necesitas |
