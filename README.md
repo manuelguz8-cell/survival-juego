@@ -6,9 +6,9 @@
 
 ## Tráiler
 
-[![Ver el tráiler de Survival](imagenes/horda.jpg)](https://github.com/manuelguz8-cell/survival-juego/blob/main/videos/survival-trailer.mp4)
+[![Ver el tráiler de Survival](imagenes/horda.jpg)](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-trailer-1080p.mp4)
 
-▶ **[Ver el tráiler](https://github.com/manuelguz8-cell/survival-juego/blob/main/videos/survival-trailer.mp4)** (se reproduce en GitHub) · [versión HD 1080p](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-trailer-1080p.mp4) (descarga)
+▶ **[Tráiler en HD 1080p](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-trailer-1080p.mp4)** · [versión ligera, 26 MB](https://github.com/manuelguz8-cell/survival-juego/raw/main/videos/survival-trailer.mp4) (se descargan para verlos)
 
 ## Descargar
 
