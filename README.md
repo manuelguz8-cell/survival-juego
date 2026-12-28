@@ -42,9 +42,7 @@ La IPA **no está firmada**, así que no se instala con solo tocarla: hace falta
 
 **Paso a paso con ESign**
 
-1. **Instala ESign.** Lo más fácil, en **Safari del iPhone**: abre el portal de ESign **[davidios.link](https://davidios.link)** (de David, el autor de ESign) y toca **Instalar** en ESign; ahí también está el **perfil de DNS**, cada uno con un toque. También puedes instalar solo ESign desde la **[página de descargas](https://manuelguz8-cell.github.io/survival-juego/)** (botón «Instalar ESign»), o descargar la **[IPA de ESign](https://github.com/davidum19/Delt4-OTA/releases/download/266/hanke.ipa)** para firmarla con otra herramienta.
-
-   Al instalar ESign **no se descarga un archivo**: sale el aviso **«…intenta instalar ESign»** → **Instalar**, y el icono aparece en la pantalla de inicio. (Solo en Safari, en el iPhone; en PC no hace nada.) En davidios.link, **no uses «Bloquear actualizaciones»**: deja el iPhone sin parches de seguridad de iOS.
+1. **Instala ESign.** En **Safari del iPhone**, desde la **[página de descargas](https://manuelguz8-cell.github.io/survival-juego/)**, toca **«Instalar ESign»**: sale el aviso **«…intenta instalar ESign»** → **Instalar**, y el icono aparece en la pantalla de inicio (no descarga un archivo; en PC no hace nada). Como alternativa, descarga la **[IPA de ESign](https://github.com/davidum19/Delt4-OTA/releases/download/266/hanke.ipa)** y fírmala con otra herramienta.
 2. **Confía en ESign.** La primera vez no abre. Ve a **Ajustes → General → VPN y gestión de dispositivos**, toca el certificado de ESign y dale **Confiar**. Ahora sí abre.
 3. **Mete un certificado en ESign.** Para firmar, ESign necesita un certificado (archivos `.p12` y `.mobileprovision`, a veces juntos en un `.zip`). Consíguelo de una fuente de confianza, ábrelo con ESign o impórtalo en **Ajustes de ESign → Certificado**; si el `.p12` tiene contraseña, te la pide.
 4. **Baja el juego.** Descarga `Survival-iPhone.ipa` de la tabla de arriba; queda en **Archivos**.
@@ -60,7 +58,7 @@ Con una cuenta gratuita, Apple puede invalidar la firma y la app deja de abrir a
 
 Pasos:
 
-1. Consigue el perfil `.mobileconfig` de una guía de confianza, como la [Ultimate Sideloading Guide de WSF Team](https://whysoooofurious.github.io/Ultimate-Sideloading-Guide), y abre su enlace en **Safari** (otros navegadores no instalan perfiles).
+1. Desde la **[página de descargas](https://manuelguz8-cell.github.io/survival-juego/)** toca **«Instalar el DNS»** (o abre [este perfil](https://davidum19.github.io/ios-perfil/CFDNS-CP144%20(1).mobileconfig) en **Safari**; es de WSF Team). Otros navegadores no instalan perfiles.
 2. Sale el aviso **«Este sitio web intenta descargar un perfil de configuración»** → toca **Permitir**.
 3. Aparece **«Perfil descargado»** → toca **Cerrar**. El perfil aún no está puesto.
 4. Entra a **Ajustes**. Arriba del todo sale **«Perfil descargado»**; tócalo (si no aparece: **Ajustes → General → VPN y gestión de dispositivos**, y ahí está). Apple muestra esta pantalla con captura en su [guía oficial](https://support.apple.com/es-es/102400).
