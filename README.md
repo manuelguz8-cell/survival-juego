@@ -30,7 +30,46 @@
 <details>
 <summary><b>iPhone</b></summary>
 
-La IPA **no está firmada**, así que no se instala con solo tocarla. Necesitas una herramienta que la firme con tu propia cuenta de Apple, como AltStore o Sideloadly. Con una cuenta gratuita, Apple pide renovar la firma cada 7 días.
+La IPA **no está firmada**, así que no se instala con solo tocarla: hace falta una app que la firme. La más fácil, desde el propio iPhone, es **ESign**, que funciona en cualquier versión de iOS (desde una PC también sirven AltStore o Sideloadly). Con un certificado gratuito la firma dura unos 7 días y hay que repetirla; por eso mucha gente usa un certificado «nuevo» (recién salido, aún sin revocar) y el DNS de más abajo.
+
+**Paso a paso con ESign**
+
+1. **Instala ESign.** Abre en **Safari** (tiene que ser Safari) uno de estos enlaces:
+   - OTA, se instala al tocarlo: `itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/davidum19/Delt4-OTA/refs/heads/main/hanko/manifest.plist`
+   - IPA directa, por si la firmas con otra herramienta: `https://github.com/davidum19/Delt4-OTA/releases/download/266/hanke.ipa`
+
+   Con el OTA sale **«…intenta instalar ESign»** → **Instalar**. El icono aparece en la pantalla de inicio.
+2. **Confía en ESign.** La primera vez no abre. Ve a **Ajustes → General → VPN y gestión de dispositivos**, toca el certificado de ESign y dale **Confiar**. Ahora sí abre.
+3. **Mete un certificado en ESign.** Para firmar, ESign necesita un certificado (archivos `.p12` y `.mobileprovision`, a veces juntos en un `.zip`). Consíguelo de una fuente de confianza, ábrelo con ESign o impórtalo en **Ajustes de ESign → Certificado**; si el `.p12` tiene contraseña, te la pide.
+4. **Baja el juego.** Descarga `Survival-iPhone.ipa` de la tabla de arriba; queda en **Archivos**.
+5. **Impórtalo y fírmalo.** En ESign toca **+** (o compártelo a ESign desde Archivos), elige el IPA y dale **Firmar** con tu certificado. Al terminar, **Instalar**; iOS pregunta → **Instalar**.
+6. **Confía en el juego.** Otra vez **Ajustes → General → VPN y gestión de dispositivos**, toca el certificado del juego y **Confiar**. Ya puedes abrir Survival.
+7. Si a los pocos días deja de abrir, vuelve a firmarlo en ESign (paso 5). Para que aguante más, mira lo del DNS aquí abajo.
+
+ESign, el certificado y esos enlaces son de terceros, no míos: revísalos antes de usarlos, y no metas tu contraseña de Apple en sitios raros.
+
+**Que la firma no se caiga (DNS anti-revoke, opcional)**
+
+Con una cuenta gratuita, Apple puede invalidar la firma y la app deja de abrir antes de los 7 días. Un perfil de DNS evita esa parte: al instalar una app, el iPhone le pregunta a los servidores de Apple si el certificado sigue valiendo (`ocsp.apple.com`, `valid.apple.com` y otros); el perfil manda esas consultas por un DNS que no deja llegar a esos servidores, así la comprobación no se completa y la firma aguanta. No quita nada del iPhone: borras el perfil y todo vuelve a la normalidad.
+
+Pasos:
+
+1. Consigue el perfil `.mobileconfig` de una guía de confianza, como la [Ultimate Sideloading Guide de WSF Team](https://whysoooofurious.github.io/Ultimate-Sideloading-Guide), y abre su enlace en **Safari** (otros navegadores no instalan perfiles).
+2. Sale el aviso **«Este sitio web intenta descargar un perfil de configuración»** → toca **Permitir**.
+3. Aparece **«Perfil descargado»** → toca **Cerrar**. El perfil aún no está puesto.
+4. Entra a **Ajustes**. Arriba del todo sale **«Perfil descargado»**; tócalo (si no aparece: **Ajustes → General → VPN y gestión de dispositivos**, y ahí está).
+5. Arriba a la derecha, **Instalar**. Te pide el **código del iPhone**.
+6. Sale un aviso de que es de un creador que no es Apple → **Instalar** otra vez, y **Instalar** para confirmar. Luego **Listo**.
+7. Si al terminar el iPhone **pide reiniciar**, acepta. Si no lo pide, queda activo de inmediato; y si después una app no abre, reinícialo igual (varias guías lo recomiendan como arreglo).
+8. Para quitarlo: **Ajustes → General → VPN y gestión de dispositivos**, tocas el perfil y **Eliminar perfil**.
+
+Dos avisos de iOS al instalar cualquier perfil: tienes **8 minutos** desde que lo descargas o se borra solo, y si no estás en un sitio habitual quizá debas **apagar un momento «Protección de dispositivo robado»** (Ajustes → Face ID y código) y volver a encenderla al terminar.
+
+Cuidados, porque es de terceros y toca el iPhone entero:
+
+- **Usa la versión normal o de solo instalación, no la que bloquea actualizaciones** («+ UB» / «Update Blocker»): esa deja tu iPhone sin actualizaciones de iOS, y con ellas se quedan fuera los parches de seguridad.
+- Todo tu tráfico pasa por ese DNS, así que quien lo hizo podría ver a qué te conectas. Instálalo solo si confías en la fuente.
+- No es de Apple ni mío, y no siempre funciona. Si algo se pone raro, borra el perfil.
 
 </details>
 
