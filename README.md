@@ -57,7 +57,7 @@ Pasos:
 1. Consigue el perfil `.mobileconfig` de una guía de confianza, como la [Ultimate Sideloading Guide de WSF Team](https://whysoooofurious.github.io/Ultimate-Sideloading-Guide), y abre su enlace en **Safari** (otros navegadores no instalan perfiles).
 2. Sale el aviso **«Este sitio web intenta descargar un perfil de configuración»** → toca **Permitir**.
 3. Aparece **«Perfil descargado»** → toca **Cerrar**. El perfil aún no está puesto.
-4. Entra a **Ajustes**. Arriba del todo sale **«Perfil descargado»**; tócalo (si no aparece: **Ajustes → General → VPN y gestión de dispositivos**, y ahí está).
+4. Entra a **Ajustes**. Arriba del todo sale **«Perfil descargado»**; tócalo (si no aparece: **Ajustes → General → VPN y gestión de dispositivos**, y ahí está). Apple muestra esta pantalla con captura en su [guía oficial](https://support.apple.com/es-es/102400).
 5. Arriba a la derecha, **Instalar**. Te pide el **código del iPhone**.
 6. Sale un aviso de que es de un creador que no es Apple → **Instalar** otra vez, y **Instalar** para confirmar. Luego **Listo**.
 7. Si al terminar el iPhone **pide reiniciar**, acepta. Si no lo pide, queda activo de inmediato; y si después una app no abre, reinícialo igual (varias guías lo recomiendan como arreglo).
