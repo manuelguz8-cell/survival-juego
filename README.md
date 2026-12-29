@@ -1,6 +1,6 @@
 # SURVIVAL
 
-**Oleadas de zombis en una ciudad abandonada y en un circo que nadie apagó, solo o con hasta tres amigos.** Para Android, iPhone y PC.
+**Oleadas de zombis en una ciudad abandonada, en un circo que nadie apagó y en un puerto de caricatura en blanco y negro, solo o con hasta tres amigos.** Para Android, iPhone y PC.
 
 ![Menú principal de Survival](imagenes/portada.jpg)
 
@@ -16,13 +16,15 @@
 
 | | Archivo | Tamaño | Necesitas |
 |---|---|---|---|
-| **Android** | [Survival-Android.apk](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk) | 923 MB | Android 7 o superior, de 64 bits |
-| **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 686 MB | iOS 15 o superior y una app para firmarla |
-| **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 673 MB | Windows de 64 bits y tarjeta de video con Vulkan |
+| **Android** | [Survival-Android.apk](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk) | 1.2 GB | Android 7 o superior, de 64 bits |
+| **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/download/v0.10.0/Survival-iPhone.ipa) | 686 MB | iOS 15 o superior y una app para firmarla |
+| **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 887 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**Traen la versión 0.10.0 completa: se instala y se juega, sin descargar nada más.** Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión.
+**Android y PC traen la versión 0.13.2 completa; iPhone, la 0.10.0 mientras se prepara la nueva. Se instala y se juega, sin descargar nada más.** Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión: la tuya se lee abajo a la izquierda, en el menú.
 
-**¿Ya lo tienes instalado?** Al abrirlo te ofrece cada versión nueva; no hace falta volver a descargarlo. Pero si lo instalaste antes de la 0.10.0, poner este archivo encima, **sin desinstalar**, hace que las siguientes actualizaciones pesen mucho menos.
+**¿No te sale el aviso para actualizar?** Descarga el archivo de tu equipo e instálalo **encima, sin desinstalar**: conservas tu progreso, quedas en la 0.13.2 y desde ahí el juego busca las versiones nuevas con más insistencia, te dice si algo falló y te deja reintentar tocando la versión en el menú. En PC, descomprime el ZIP nuevo y usa esa carpeta en lugar de la anterior.
+
+**¿Ya lo tienes al día?** No hace falta volver a descargarlo, pero instalar este archivo encima hace que las siguientes actualizaciones pesen mucho menos.
 
 ### Cómo se instala
 
@@ -107,7 +109,7 @@ Hospital, centro comercial, comisaría, gasolinera y decenas de casas y locales 
 | ![El retén entre la neblina](imagenes/ciudad-neblina.jpg) | ![Estacionamiento del centro comercial](imagenes/ciudad-centro-comercial.jpg) |
 
 ### El Circo de la Risa
-Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de la gran carpa, súbete al carrusel, que sigue girando, busca botín en los puestos y los remolques, o entra a la **Casa de la Risa**: pasillos torcidos, una sala de espejos y un teatro de títeres. Hay luna llena, neblina o lluvia, y la barda se rompe por sitios distintos en cada partida. La horda también es del circo: payasos de pista, mozos y acróbatas. Aquí el primer jefe siempre es el Payaso.
+Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de la gran carpa, súbete al carrusel y a la rueda de la fortuna, que siguen girando, camina por las vías de la montaña rusa, busca botín en los puestos y los remolques, o entra a la **Casa de la Risa**: pasillos torcidos, una sala de espejos y un teatro de títeres. Hay luna llena, neblina o lluvia, y la barda se rompe por sitios distintos en cada partida. La horda también es del circo: payasos de pista, mozos y acróbatas. Aquí el primer jefe siempre es el Payaso.
 
 ![La entrada del circo](imagenes/circo-entrada.jpg)
 
@@ -119,6 +121,15 @@ Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de 
 ![La avenida de la feria](imagenes/circo-avenida.jpg)
 
 ![La horda del circo](imagenes/circo-horda.jpg)
+
+### Puerto Ceniza, un mapa de caricatura
+Blanco, negro y tinta, como una caricatura de los años 30. Son dos escenarios de la misma bahía: **Los Muelles**, con grúas, almacenes y un barrio de casas torcidas, y **El Faro**, una punta rocosa con su caserío. El mapa está dividido en secciones con portones que se abren con los puntos que ganas. La horda tiene mañas propias: el marinero te lanza un calamar que mancha la pantalla, el estibador embiste y el grumete te salta encima.
+
+![La horda de Puerto Ceniza en los muelles](imagenes/puerto-muelles.jpg)
+
+| | |
+|---|---|
+| ![El Faro](imagenes/puerto-faro.jpg) | ![Frenesí en Los Muelles](imagenes/puerto-horda.jpg) |
 
 ### Jefes con sus propias mañas
 Cada cinco oleadas llega un jefe, y cada mapa tiene los suyos.
@@ -146,20 +157,21 @@ También en el circo, entre un jefe y otro. El **Lanzacuchillos** se arranca los
 | ![El Lanzacuchillos](imagenes/circo-lanzacuchillos.jpg) | ![El Domador](imagenes/circo-domador.jpg) |
 
 ### Un arsenal para armar a tu gusto
-- **18 armas** en seis clases: pistolas, subfusiles, escopetas, fusiles, precisión y ametralladoras.
-- **Accesorios:** miras, silenciador, compensador, láser, empuñadura y cargador ampliado.
+- **30 armas** en seis clases: pistolas, subfusiles, escopetas, fusiles, precisión y ametralladoras. No salen las mismas en todos los mapas.
+- **Accesorios:** más de veinte miras, silenciador, compensador, láser, empuñadura y cargador ampliado.
 - **Acabados** que se ganan cumpliendo misiones con cada arma.
+- **Cuchillo** para cuando los tienes encima.
 - **Granada, molotov y señuelo con sirena** para cuando la calle se llena.
-- **Un vendedor ambulante** que llega en su camioneta blindada justo antes de cada jefe.
+- **Un vendedor ambulante** que llega justo antes de cada jefe: en camioneta blindada, en monociclo o en un coche de época, según el mapa.
 
 ![La armería, con los acabados de un fusil](imagenes/armeria.jpg)
 
 ### Mejor acompañado
-Cooperativo de hasta **4 jugadores**, por internet con un código de sala o en la misma red WiFi. Hay lista de amigos con invitaciones, chat de texto, y puedes levantar a un compañero caído.
+Cooperativo de hasta **4 jugadores**, por internet con un código de sala o en la misma red WiFi. Hay lista de amigos con invitaciones, chat de texto y de voz (con todo el equipo o solo con quien tengas cerca), y puedes levantar a un compañero caído.
 
 ### Modos
 - **Supervivencia** (en el circo, **Última función**)**:** oleadas cada vez más duras, con un respiro entre cada una.
-- **Frenesí:** en los dos mapas; sin descanso, con más zombis y los rápidos desde el principio.
+- **Frenesí:** en todos los mapas; sin descanso, con más zombis y los rápidos desde el principio.
 - **Entrenamiento:** una plaza pequeña para aprender a moverte y apuntar.
 
 ## Controles
@@ -177,6 +189,7 @@ Cooperativo de hasta **4 jugadores**, por internet con un código de sala o en l
 | Usar o recoger | E | Lanzar | G (mantener y soltar) |
 | Curarse | Q | Mochila | Tab o I |
 | Mapa | M | Chat | T |
+| Cuchillo | V | Hablar | B |
 
 ## Antes de jugar
 - Tiene **violencia y sangre**. La sangre y las marcas de bala se quitan en Ajustes.
