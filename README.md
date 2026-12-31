@@ -1,6 +1,6 @@
 # SURVIVAL
 
-**Oleadas de zombis en una ciudad abandonada, en un circo que nadie apagó y en un puerto de caricatura en blanco y negro, solo o con hasta tres amigos.** Para Android, iPhone y PC.
+**Oleadas de zombis en una ciudad abandonada, en un centro comercial a oscuras, en un circo que nadie apagó y en un puerto de caricatura en blanco y negro, solo o con hasta tres amigos.** Para Android, iPhone y PC.
 
 ![Menú principal de Survival](imagenes/portada.jpg)
 
@@ -16,13 +16,13 @@
 
 | | Archivo | Tamaño | Necesitas |
 |---|---|---|---|
-| **Android** | [Survival-Android.apk](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk) | 1.2 GB | Android 7 o superior, de 64 bits |
+| **Android** | [Survival-Android.apk](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Android.apk) | 1.4 GB | Android 7 o superior, de 64 bits |
 | **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 904 MB | iOS 15 o superior y una app para firmarla |
-| **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 887 MB | Windows de 64 bits y tarjeta de video con Vulkan |
+| **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 993 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**Traen la versión 0.13.2 completa: se instala y se juega, sin descargar nada más.** Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión: la tuya se lee abajo a la izquierda, en el menú.
+**Los de Android y PC traen la 0.17.0 completa: se instala y se juega.** El de iPhone trae la 0.13.2 y, al abrirlo, el juego te ofrece la 0.17.0 (unos 150 MB). Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión: la tuya se lee abajo a la izquierda, en el menú.
 
-**¿No te sale el aviso para actualizar?** Descarga el archivo de tu equipo e instálalo **encima, sin desinstalar**: conservas tu progreso, quedas en la 0.13.2 y desde ahí el juego busca las versiones nuevas con más insistencia, te dice si algo falló y te deja reintentar tocando la versión en el menú. En PC, descomprime el ZIP nuevo y usa esa carpeta en lugar de la anterior.
+**¿No te sale el aviso para actualizar?** Descarga el archivo de tu equipo e instálalo **encima, sin desinstalar**: conservas tu progreso y desde ahí el juego busca las versiones nuevas con más insistencia, te dice si algo falló y te deja reintentar tocando la versión en el menú. En PC, descomprime el ZIP nuevo y usa esa carpeta en lugar de la anterior.
 
 **¿Ya lo tienes al día?** No hace falta volver a descargarlo, pero instalar este archivo encima hace que las siguientes actualizaciones pesen mucho menos.
 
@@ -108,6 +108,17 @@ Hospital, centro comercial, comisaría, gasolinera y decenas de casas y locales 
 | ![Calle al atardecer con un carro en llamas](imagenes/ciudad-atardecer.jpg) | ![El hospital durante una tormenta](imagenes/ciudad-tormenta.jpg) |
 | ![El retén entre la neblina](imagenes/ciudad-neblina.jpg) | ![Estacionamiento del centro comercial](imagenes/ciudad-centro-comercial.jpg) |
 
+### Plaza Cenit, un centro comercial a oscuras
+Tres pisos que se quedaron vacíos en plena Navidad: el árbol se vino abajo, los adornos siguen colgados y las escaleras ya no suben. Hay cine, área de comida, locales y pasillos con botín. Al fondo sigue encendido **Space Zone**, un salón de juegos láser con su cohete y sus luces de neón, y de ahí sale su propia horda.
+
+![Space Zone, el salón de juegos láser](imagenes/plaza-space.jpg)
+
+| | |
+|---|---|
+| ![El patio, con el árbol de Navidad caído](imagenes/plaza-navidad.jpg) | ![Space Zone desde el pasillo](imagenes/plaza-patio.jpg) |
+
+![El área de comida](imagenes/plaza-comida.jpg)
+
 ### El Circo de la Risa
 Un circo de noche con los focos todavía encendidos. Defiéndete en la pista de la gran carpa, súbete al carrusel y a la rueda de la fortuna, que siguen girando, camina por las vías de la montaña rusa, busca botín en los puestos y los remolques, o entra a la **Casa de la Risa**: pasillos torcidos, una sala de espejos y un teatro de títeres. Hay luna llena, neblina o lluvia, y la barda se rompe por sitios distintos en cada partida. La horda también es del circo: payasos de pista, mozos y acróbatas. Aquí el primer jefe siempre es el Payaso.
 
@@ -134,7 +145,7 @@ Blanco, negro y tinta, como una caricatura de los años 30. Son dos escenarios d
 ### Jefes con sus propias mañas
 Cada cinco oleadas llega un jefe, y cada mapa tiene los suyos.
 
-**En la ciudad:** el **Líder Infectado** llama a la horda, el **Bruto** embiste y arranca el asfalto para lanzártelo, el **Soldado Fantasma** se vuelve casi invisible y la **Enfermera Corrupta** infecta y levanta a los caídos.
+**En la ciudad y en Plaza Cenit:** el **Líder Infectado** llama a la horda, el **Bruto** embiste y arranca el asfalto para lanzártelo, el **Soldado Fantasma** se vuelve casi invisible y la **Enfermera Corrupta** infecta y levanta a los caídos.
 
 | | |
 |---|---|
