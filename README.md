@@ -20,7 +20,7 @@
 | **iPhone** | [Survival-iPhone.ipa](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-iPhone.ipa) | 904 MB | iOS 15 o superior y una app para firmarla |
 | **PC** | [Survival-Windows.zip](https://github.com/manuelguz8-cell/survival-juego/releases/latest/download/Survival-Windows.zip) | 993 MB | Windows de 64 bits y tarjeta de video con Vulkan |
 
-**Los de Android y PC traen la 0.17.0 completa: se instala y se juega.** El de iPhone trae la 0.13.2 y, al abrirlo, el juego te ofrece la 0.17.0 (unos 150 MB). Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión: la tuya se lee abajo a la izquierda, en el menú.
+**Los de Android y PC traen la 0.17.0 completa: se instala y se juega.** El de iPhone trae la 0.13.2 y, al abrirlo, el juego te ofrece la 0.17.1 (unos 185 MB). Descárgalos con WiFi. Las versiones que salgan después llegan dentro del juego: cuando te avise, toca **ACTUALIZAR**, ciérralo y vuelve a abrirlo. Para jugar en línea, todos deben tener la misma versión: la tuya se lee abajo a la izquierda, en el menú.
 
 **¿No te sale el aviso para actualizar?** Descarga el archivo de tu equipo e instálalo **encima, sin desinstalar**: conservas tu progreso y desde ahí el juego busca las versiones nuevas con más insistencia, te dice si algo falló y te deja reintentar tocando la versión en el menú. En PC, descomprime el ZIP nuevo y usa esa carpeta en lugar de la anterior.
 
